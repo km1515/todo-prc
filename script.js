@@ -17,7 +17,7 @@ function addTask(text) {
   const del = document.createElement("button");
   del.type = "button";
   del.className = "delete";
-  del.textContent = "削除";
+  del.textContent = "完了！";
   del.addEventListener("click", () => {
     list.removeChild(item);
     updateEmptyState();
